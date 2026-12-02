@@ -12,14 +12,14 @@
 
 buildPythonApplication rec {
   pname = "fedifetcher";
-  version = "8.2.4";
+  version = "8.2.5";
   pyproject = true;
 
   src = fetchFromGitHub {
     owner = "nanos";
     repo = "FediFetcher";
     tag = "v${version}";
-    hash = "sha256-00F2aTHn3VuzNsmbBSdHGKpmiPluLFpA+wSMYydkKUA=";
+    hash = "sha256-B0TYtXx0Gr+apXVwSZkR8wU315P/NUrILn0D3EMkBFk=";
   };
 
   buildInputs = [ setuptools ];
