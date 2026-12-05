@@ -2,11 +2,11 @@
 
 pkgs.stdenvNoCC.mkDerivation rec {
   pname = "vuetorrent";
-  version = "2.37.0";
+  version = "2.38.0";
 
   src = pkgs.fetchurl {
     url = "https://github.com/WDaan/VueTorrent/releases/download/v${version}/vuetorrent.zip";
-    sha256 = "sha256-UkSikxSkvvzB/7ZZ6LiwP4wahLej0/JqZRvWBptXp+0=";
+    sha256 = "sha256-FYLE5nF3XcGpnBTYS4PQR5LxCganlwjfWIzfc2vMlyk=";
   };
 
   buildInputs = with pkgs; [ unzip ];
