@@ -25,6 +25,7 @@ steps:
       - nix run 'nixpkgs#lixPackageSets.latest.nix-update' -- --flake --version branch slurp-gts
       - nix run 'nixpkgs#lixPackageSets.latest.nix-update' -- --flake --version branch=main torrent-best-blocklist
       - nix run 'nixpkgs#lixPackageSets.latest.nix-update' -- --flake vuetorrent
+      - nix run 'nixpkgs#lixPackageSets.latest.nix-update' -- --flake wgephemeralpeer
   - name: push
     image: docker.io/appleboy/drone-git-push
     settings:

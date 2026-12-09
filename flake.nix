@@ -61,6 +61,7 @@
               vuetorrent = callPackage ./packages/vuetorrent.nix { };
               weewx = callPython312Package ./packages/weewx.nix { };
               weewx-proxy = callBeamPackage ./packages/weewx-proxy.nix { };
+              wgephemeralpeer = callPackage ./packages/wgephemeralpeer.nix { };
             };
 
           overlayAttrs = config.packages;
