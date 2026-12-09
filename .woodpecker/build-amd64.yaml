@@ -14,3 +14,4 @@ steps:
       - nix build '.#fennel-ls'
       - nix build '.#q'
       - nix build '.#vuetorrent'
+      - nix build '.#wgephemeralpeer'

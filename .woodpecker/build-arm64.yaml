@@ -14,3 +14,4 @@ steps:
       - nix build '.#q'
       - nix build --fallback '.#weewx'
       - nix build --fallback '.#weewx-proxy'
+      - nix build '.#wgephemeralpeer'
