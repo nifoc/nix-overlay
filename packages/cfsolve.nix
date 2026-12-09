@@ -7,13 +7,13 @@
 }:
 rustPlatform.buildRustPackage rec {
   pname = "cfsolve";
-  version = "0-unstable-2026-12-04";
+  version = "0-unstable-2026-12-09";
 
   src = fetchFromGitHub {
     owner = "chris124567";
     repo = pname;
-    rev = "bf03ab6d8493a7c5fdfce5b713f2f1c5ae2f872a";
-    hash = "sha256-Pf48dBmVLtZ3P+sH8IgwBBWLesImCP2wmzIJJJzZ+Is=";
+    rev = "96f0a99327f2f634a9f94667521cca9265872f02";
+    hash = "sha256-ChHRUyUc929JAhIoZreHx/ZLdW2B2Qs7gIzfpeawpLE=";
   };
 
   cargoHash = "sha256-TXZTAkiqxFMUX19C7R/rApPyaToHqIXrVTw15f7cK6w=";
