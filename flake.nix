@@ -52,6 +52,7 @@
               octodns-desec = callPythonPackage ./packages/octodns-desec.nix { };
               octodns-ovh = callPythonPackage ./packages/octodns-ovh.nix { };
               phantomjs = callPackage ./packages/phantomjs.nix { };
+              pinentry-swift = callPackage ./packages/pinentry-swift.nix { };
               q = callPackage ./packages/q.nix { };
               rift = callPackage ./packages/rift.nix { };
               slurp-gts = callPackage ./packages/slurp-gts.nix { };
