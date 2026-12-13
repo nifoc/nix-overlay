@@ -11,14 +11,14 @@
 
 buildPythonPackage rec {
   pname = "octodns-desec";
-  version = "1.3.0";
+  version = "1.4.0";
   pyproject = true;
 
   src = pkgs.fetchFromGitHub {
     owner = "rootshell-labs";
     repo = "octodns-desec";
     tag = "${version}";
-    hash = "sha256-tRviqrNkKYWj4a3EWCJEco8AnzFuRkvSCzZ1HrSye/I=";
+    hash = "sha256-rrwAH/hhednahT4e4iLUg9oqlyK3LE+iWE/XBnDVgsY=";
   };
 
   build-system = [
@@ -30,11 +30,12 @@ buildPythonPackage rec {
     requests
   ];
 
+  env.OCTODNS_RELEASE = 1;
+
   pythonImportsCheck = [ "octodns_desec" ];
 
   nativeCheckInputs = [
     pytestCheckHook
-    requests-mock
   ];
 
   meta = {
