@@ -21,14 +21,14 @@
 
 buildPythonApplication rec {
   pname = "bulk-downloader-for-reddit";
-  version = "2.6.2-unstable-2026-04-12";
+  version = "2.6.2-unstable-2026-12-13";
   pyproject = true;
 
   src = pkgs.fetchFromGitHub {
     owner = "Serene-Arc";
     repo = pname;
-    rev = "cd336596dc2facf57c35575a42b002b503ed6ec2";
-    hash = "sha256-FOT/lxf0iU9EUxCttArjRkItFw0C+Gt6bcIAcb/3mJ0=";
+    rev = "187c51118f54efe9221ae62d7a4313b99af4bb71";
+    hash = "sha256-P6DY2gd6HFWadsKdL+yC45IEQuBOxbqtBVKcyE98/18=";
   };
 
   patches = [
