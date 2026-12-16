@@ -7,16 +7,16 @@
 }:
 rustPlatform.buildRustPackage rec {
   pname = "cfsolve";
-  version = "0-unstable-2026-12-10";
+  version = "0-unstable-2026-12-15";
 
   src = fetchFromGitHub {
     owner = "chris124567";
     repo = pname;
-    rev = "5f60522fc5411c7dcdfb3f614a3005adbd9dab48";
-    hash = "sha256-UIaRi46rEhgmITUzZtJrLjrsr1twJxKoR3erBwH+PN0=";
+    rev = "044267b64ebf52c35fd0e8d1779e701b4d8a45cc";
+    hash = "sha256-88J2GGAS7nc6nqiRZnh8IWOhXYISYVgyaWgKbrbye/Y=";
   };
 
-  cargoHash = "sha256-TXZTAkiqxFMUX19C7R/rApPyaToHqIXrVTw15f7cK6w=";
+  cargoHash = "sha256-iJHXSsXVHGW1smklSNu2Ymk/IBYv3l9zaF0Fazdte4c=";
 
   nativeBuildInputs = [
     cmake
