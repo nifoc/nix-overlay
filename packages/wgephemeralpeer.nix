@@ -5,13 +5,13 @@
 }:
 buildGoModule rec {
   pname = "wgephemeralpeer";
-  version = "1.0.6";
+  version = "1.0.7";
 
   src = fetchFromGitHub {
     owner = "mullvad";
     repo = "wgephemeralpeer";
     rev = "v${version}";
-    hash = "sha256-Dut6XnWWjtrmuuCxqwdLN4rnicXp1+MgZLkmmnCaZUc=";
+    hash = "sha256-szoy+F1ppbUwNP4HUu+3rpq4rPyQzlFjYZcUEqUS4Eg=";
   };
 
   vendorHash = null;
