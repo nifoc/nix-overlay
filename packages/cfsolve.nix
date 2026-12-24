@@ -4,6 +4,8 @@
   fetchFromGitHub,
   cmake,
   git,
+  pkg-config,
+  zstd,
 }:
 rustPlatform.buildRustPackage rec {
   pname = "cfsolve";
@@ -18,10 +20,16 @@ rustPlatform.buildRustPackage rec {
 
   cargoHash = "sha256-iJHXSsXVHGW1smklSNu2Ymk/IBYv3l9zaF0Fazdte4c=";
 
+  buildInputs = [
+    zstd
+  ];
+
   nativeBuildInputs = [
     cmake
     git
+    pkg-config
     rustPlatform.bindgenHook
+    rustPlatform.cargoSetupHook
   ];
 
   doCheck = false;
