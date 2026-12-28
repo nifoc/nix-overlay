@@ -2,13 +2,13 @@
 
 pkgs.stdenvNoCC.mkDerivation rec {
   pname = "ai-robots-txt";
-  version = "2.3";
+  version = "2.4";
 
   src = pkgs.fetchFromGitHub {
     owner = "ai-robots-txt";
     repo = "ai.robots.txt";
     rev = "v${version}";
-    hash = "sha256-Yp8pIJtXpx48q9NPP4kodLnA+oIH5PeJrN+MycKsHzs=";
+    hash = "sha256-5ZjV7P3GDPPKHauFTx3ToNi9hNX7u/EALEgpaxW8hKY=";
   };
 
   installPhase = ''

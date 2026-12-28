@@ -2,13 +2,13 @@
 
 pkgs.stdenvNoCC.mkDerivation {
   pname = "torrent-best-blocklist";
-  version = "1.1.5-unstable-2026-09-22";
+  version = "1.2.1-unstable-2026-12-27";
 
   src = pkgs.fetchFromGitHub {
     owner = "waelisa";
     repo = "Best-blocklist";
-    rev = "c79d5e562f20b3017df8eb66e47283de1239844d";
-    hash = "sha256-WuYMQFGCaqOVteM5t4N+pXXuqv6gCBS2DYWy8irUQbM=";
+    rev = "bcdd1b736c6cf484c0d9ddcab53168244183cd4f";
+    hash = "sha256-+VlY74mqpD5Pd+3Yr1aQNg7SydUdv+oimM6c+3fXoT0=";
   };
 
   buildInputs = with pkgs; [ unzip ];
