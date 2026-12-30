@@ -7,16 +7,16 @@
 }:
 rustPlatform.buildRustPackage rec {
   pname = "rift";
-  version = "0.9.6";
+  version = "0.9.7";
 
   src = fetchFromGitHub {
     owner = "acsandmann";
     repo = pname;
     rev = "v${version}";
-    hash = "sha256-Bx0vQN4wFDe+tUjVxbkx2Tz4FOoBxrJf1XxrqXzeCw8=";
+    hash = "sha256-OBasjoOC3Mbv7fwmpDYrRRmVtH3eNpOZijIZ5QL/+a8=";
   };
 
-  cargoHash = "sha256-GcFJFUOvCHw4MYhUrN8BHrPd6/NmDBZV7rzm7oGO4BU=";
+  cargoHash = "sha256-Y/NwjjNei19IoTIYy80e3e+8z5U42rdMmwqi7BcB7YQ=";
 
   buildInputs = lib.optionals stdenv.hostPlatform.isDarwin [
     apple-sdk_15
